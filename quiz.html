@@ -131,6 +131,8 @@
       .nav-inner .btn { display: none; }
     }
     @media (prefers-reduced-motion: reduce) { .screen.active { animation: none; } .bar-fill, .progress-fill { transition: none; } }
+    .site-footer { border-top: 1px solid var(--border); padding: 28px 20px; text-align: center; font-size: 13px; color: var(--muted); }
+    .site-footer a { color: var(--muted); }
   </style>
 </head>
 <body>
@@ -185,7 +187,7 @@
         <div class="hp" aria-hidden="true"><label for="g-website">Website</label><input id="g-website" tabindex="-1" autocomplete="off"></div>
         <button class="btn btn-green" id="btn-gate" type="submit" style="width:100%">See My Full Report →</button>
         <p class="err" id="gate-err" role="alert">Please enter a valid email.</p>
-        <p class="fine" style="text-align:center">Everix may email you about your results. No spam, and you can opt out any time.</p>
+        <p class="fine" style="text-align:center">Everix may email you about your results. No spam, and you can opt out any time. See our <a href="privacy.html" target="_blank">privacy policy</a>.</p>
       </form>
     </div>
   </section>
@@ -224,6 +226,10 @@
     <p class="disclaimer">Estimates are based on your answers and typical conversion rates. Actual results vary.</p>
   </section>
 </main>
+
+<footer class="site-footer">
+  &copy; 2026 Everix Automation Systems · [MAILING ADDRESS] · <a href="privacy.html">Privacy Policy</a>
+</footer>
 
 <script>
   const QUIZ_API = "https://speed-to-lead-production-fa73.up.railway.app/demo/quiz";

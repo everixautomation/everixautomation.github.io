@@ -76,6 +76,8 @@
     .cta p { color: var(--text-muted); margin-bottom: 16px; }
     @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
     @media (max-width: 420px) { .industries { grid-template-columns: 1fr; } .card { padding: 20px; } .nav-inner .btn { display: none; } }
+    .site-footer { border-top: 1px solid var(--border); padding: 28px 20px; text-align: center; font-size: 13px; color: var(--text-muted); }
+    .site-footer a { color: var(--text-muted); }
   </style>
 </head>
 <body>
@@ -129,7 +131,7 @@
       </div>
       <label class="consent">
         <input type="checkbox" id="consent" name="consent">
-        <span>Text me this demo. I agree to receive a few demo texts from Everix Automation, and Everix may contact me about the demo. Reply STOP any time.</span>
+        <span>Text me this demo. I agree to receive a few demo texts from Everix Automation, and Everix may contact me about the demo. Reply STOP any time. See our <a href="privacy.html" target="_blank">privacy policy</a>.</span>
       </label>
       <button type="submit" class="btn btn-dark" id="submit" style="width:100%">Send Me the Demo →</button>
       <div class="msg" id="msg" role="alert"></div>
@@ -163,6 +165,10 @@
     <a href="/" class="btn btn-outline" style="margin-left:8px">Back to Home</a>
   </div>
 </main>
+
+<footer class="site-footer">
+  &copy; 2026 Everix Automation Systems · [MAILING ADDRESS] · <a href="privacy.html">Privacy Policy</a>
+</footer>
 
 <script>
   const API = "https://speed-to-lead-production-fa73.up.railway.app/demo/lead";
